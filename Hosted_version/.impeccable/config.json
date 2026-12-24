@@ -1,0 +1,71 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-05T22:01:03.159Z",
+        "reason": "user chose the Ikebana Ma direction on the decision page, whose card palette was plaster #e9e4da; evening dark theme also ships"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "archivo",
+        "files": [
+          "versions/grey-sea/index.html"
+        ],
+        "createdAt": "2026-11-05T22:30:01.169Z",
+        "reason": "Grey Sea is a separate version with its own world (user chose it as a second version); root DESIGN.md documents the live Ikebana site"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "noto naskh arabic",
+        "files": [
+          "versions/grey-sea/index.html"
+        ],
+        "createdAt": "2026-11-05T22:30:01.355Z",
+        "reason": "Grey Sea is a separate version with its own world (user chose it as a second version); root DESIGN.md documents the live Ikebana site"
+      },
+      {
+        "rule": "design-system-color",
+        "value": "*",
+        "files": [
+          "versions/grey-sea/index.html"
+        ],
+        "createdAt": "2026-11-05T22:34:04.257Z",
+        "reason": "Grey Sea is a separate version with its own palette (user chose it as a second version); root DESIGN.md documents the live Ikebana site"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "versions/grey-sea/index.html"
+        ],
+        "createdAt": "2026-11-05T22:34:04.423Z",
+        "reason": "full-bleed section grounds; content is inset by .wrap padding (22-96px), no text touches a boundary"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "archivo",
+        "files": [
+          "versions/grey-sea/assets/css/sea.css"
+        ],
+        "createdAt": "2026-11-05T22:43:28.637Z",
+        "reason": "Grey Sea is a separate version with its own world (user chose it as a second version); root DESIGN.md documents the live Ikebana site"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "noto naskh arabic",
+        "files": [
+          "versions/grey-sea/assets/css/sea.css"
+        ],
+        "createdAt": "2026-11-05T22:43:28.825Z",
+        "reason": "Grey Sea is a separate version with its own world (user chose it as a second version); root DESIGN.md documents the live Ikebana site"
+      }
+    ]
+  }
+}

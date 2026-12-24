@@ -1,0 +1,21 @@
+{
+  "portrait.jpg": {
+    "origin": "Zahin Arman's own photo, extracted unchanged from the base64 image embedded in the old site (old-site/index.html). 1008x1008.",
+    "note": "Upscaled about 1.43x as the full-bleed hero at 1440 wide (about 1.9x at 1920). This is the only copy of the photo that exists (confirmed by Zahin, 2026-11-06), so the softness is accepted. No below-the-fold sea strip: every crop of this photo either includes him or goes blocky when enlarged."
+  },
+  "projects/blos-routine.jpg": {
+    "origin": "Headless browser capture of https://blosroutine.netlify.app/ at 1280x800 after the page loaded, 2026-11-06."
+  },
+  "projects/ember-focus.jpg": {
+    "origin": "Headless browser capture of https://emberfocus.netlify.app/ at 1280x800 after the page loaded, 2026-11-06."
+  },
+  "projects/coding-tracker.jpg": {
+    "origin": "Headless browser capture of https://coding-tracker-zahinnprojects.netlify.app/ at 1280x800 after the page loaded, 2026-11-06."
+  },
+  "projects/habit-tracker.jpg": {
+    "origin": "Headless browser capture of https://habit-project-tracker-zahinprojects.netlify.app/ at 1280x800 after the page loaded, 2026-11-06. Shows the app's sign-in screen, which is its real first screen."
+  },
+  "../fonts/*.woff2": {
+    "origin": "Archivo (variable, wdth 62-125, wght 200-700; latin and latin-ext subsets) and Noto Naskh Arabic (400, arabic subset), downloaded from Google Fonts. Both are SIL Open Font License 1.1."
+  }
+}

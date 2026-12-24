@@ -1,0 +1,233 @@
+{
+  "title": "Pick a direction for another version of your site",
+  "question": "Ikebana Ma is already built and live. Pick another direction to build as a second version, or re-roll for new ones.",
+  "options": [
+    {
+      "id": "assigned",
+      "kind": "assigned",
+      "label": "The OMR Answer Sheet",
+      "kicker": "THE ROLL",
+      "lineage": "Bangladesh board-exam OMR sheets, the form every HSC student has filled in",
+      "thesis": "Zahin's life as a filled-in answer sheet: the printed form in drop-out red, everything he actually did in graphite.",
+      "palette": [
+        "#f6efe6",
+        "#d9415b",
+        "#f3c6cf",
+        "#1c1b1f",
+        "#5b5a60"
+      ],
+      "materials": [
+        "drop-out ink on offset paper",
+        "HB pencil bubbles",
+        "timing marks down the edge"
+      ],
+      "viewport": "The sheet header: name boxes spell ZAHIN ARMAN above pencil-filled bubble columns, his photo in the photo box, 'I build. I learn. I edit.' on the signature line, channels as the subject-code row.",
+      "risk": "Light paper ground for a self-declared dark mode fan; gimmicky if the form grammar is only half-committed.",
+      "raised": [
+        {
+          "from": "challenger-airport-yellow",
+          "raise": "One colour, one job: drop-out red is only the printed form, graphite is only what Zahin filled in."
+        },
+        {
+          "from": "challenger-versailles",
+          "raise": "Strict axial reading order: numbered question blocks, top to bottom, no side quests."
+        },
+        {
+          "from": "challenger-ascii",
+          "raise": "Density as tone: progress is how many bubbles are filled, never bars or percentages."
+        }
+      ]
+    },
+    {
+      "id": "model-pick",
+      "kind": "pick",
+      "label": "Grey Sea at Cox's Bazar",
+      "kicker": "IMPECCABLE’S PICK",
+      "lineage": "Zahin's own seaside portrait, overcast Bay of Bengal light",
+      "thesis": "Calm over chaos, taken literally: the page is the grey sea he stands in front of.",
+      "palette": [
+        "#c9cdd0",
+        "#4c5257",
+        "#1a1d20",
+        "#eef0f1",
+        "#e0a33a"
+      ],
+      "materials": [
+        "full-bleed photograph",
+        "silver water light",
+        "quiet sans"
+      ],
+      "viewport": "His photo full-bleed, name set large across the horizon line, greeting above, channels along the shore.",
+      "risk": "The familiar personal-site arrangement done well; where most runs in this category land."
+    },
+    {
+      "id": "challenger-sapeur",
+      "kind": "challenger",
+      "catalogId": "pop-culture-shelf-sapeur-portrait-plate",
+      "label": "Portrait Plate",
+      "verdict": "competitive",
+      "lineage": "sapeur portrait plates with labelled captions",
+      "thesis": "Zahin on a flat painted backdrop, every part of his setup and life named in a ruled caption.",
+      "palette": [
+        "#2f6b5e",
+        "#f2ede4",
+        "#c8553d",
+        "#1d1d1b"
+      ],
+      "materials": [
+        "flat painted backdrop",
+        "printed plate frame",
+        "ruled caption"
+      ],
+      "viewport": "Portrait centred on one flat hue, leader-lined captions: Ryzen 5600, RTX 4060, Premiere Pro, faith.",
+      "case": "Person-first and clear about who he is; loses on identification, since the sapeur world is not his.",
+      "risk": "His only photo is a seaside shot, not a studio full-length, so the backdrop needs a cut-out.",
+      "hero": "https://impeccable.style/worlds/cards/pop-culture-shelf-sapeur-portrait-plate-hero.webp"
+    },
+    {
+      "id": "challenger-ikebana",
+      "kind": "challenger",
+      "catalogId": "growth-metamorphosis-branching-ikebana-ma-arrangement",
+      "label": "Ikebana Ma",
+      "verdict": "competitive",
+      "lineage": "tokonoma alcove arrangement",
+      "thesis": "Calm over chaos as composition: few elements, charged emptiness, one accent.",
+      "palette": [
+        "#e9e4da",
+        "#6b5f52",
+        "#3d5a9e",
+        "#2b2723"
+      ],
+      "materials": [
+        "plaster ground",
+        "single line",
+        "bronze base"
+      ],
+      "viewport": "One off-centre line of text rising through empty space, the name small and exact.",
+      "case": "Matches his philosophy strongly; weaker at showing projects and challenges.",
+      "risk": "Can read as borrowed Japanese aesthetics rather than Zahin's own world.",
+      "hero": "https://impeccable.style/worlds/cards/growth-metamorphosis-branching-ikebana-ma-arrangement-hero.webp"
+    },
+    {
+      "id": "challenger-sixpack",
+      "kind": "challenger",
+      "catalogId": "signals-instruments-night-flight-six-pack",
+      "label": "Night Instrument Panel",
+      "verdict": "competitive",
+      "lineage": "small aircraft night six-pack",
+      "thesis": "Nighttime thinker, dark mode advocate: his five live challenges as calm gauges in the dark.",
+      "palette": [
+        "#0b0c0d",
+        "#f2f2ee",
+        "#7fe08a",
+        "#e8a33d"
+      ],
+      "materials": [
+        "matte black panel",
+        "luminous dial markings"
+      ],
+      "viewport": "Black panel, name as a placard, challenge gauges glowing below.",
+      "case": "Honours dark mode and the challenges; says less about who he is.",
+      "risk": "Slides into the generic dark-neon portfolio if the gauges turn decorative.",
+      "hero": "https://impeccable.style/worlds/cards/signals-instruments-night-flight-six-pack-hero.webp"
+    },
+    {
+      "id": "challenger-airport-yellow",
+      "kind": "challenger",
+      "catalogId": "wayfinding-cartography-signage-terminal-yellow-wayfinding",
+      "label": "Terminal Wayfinding",
+      "verdict": "declined",
+      "lineage": "airport yellow sign bands",
+      "thesis": "Every section a sign band pointing to the next.",
+      "palette": [
+        "#ffd200",
+        "#111111",
+        "#ffffff"
+      ],
+      "materials": [
+        "yellow panel",
+        "pictograms"
+      ],
+      "viewport": "A yellow band naming his channels with arrows.",
+      "case": "Wayfinding says where to go, not who he is.",
+      "kept": "One colour, one job.",
+      "risk": "Corporate.",
+      "hero": "https://impeccable.style/worlds/cards/wayfinding-cartography-signage-terminal-yellow-wayfinding-hero.webp"
+    },
+    {
+      "id": "challenger-versailles",
+      "kind": "challenger",
+      "catalogId": "architecture-inhabitable-space-versailles-bosquet-vistas",
+      "label": "Garden Vistas",
+      "verdict": "declined",
+      "lineage": "Versailles axial gardens",
+      "thesis": "The page as an axial walk.",
+      "palette": [
+        "#3f5b3a",
+        "#d8ccb0",
+        "#b8923a"
+      ],
+      "materials": [
+        "hedge green",
+        "gravel",
+        "gilt"
+      ],
+      "viewport": "A long axis with sections as bosquets.",
+      "case": "Foreign to his world and grandiose against a calm voice.",
+      "kept": "Strict axial reading order.",
+      "risk": "Pompous.",
+      "hero": "https://impeccable.style/worlds/cards/architecture-inhabitable-space-versailles-bosquet-vistas-hero.webp"
+    },
+    {
+      "id": "challenger-ascii",
+      "kind": "challenger",
+      "catalogId": "medium-native-ascii-live-scene-render",
+      "label": "ASCII Render",
+      "verdict": "declined",
+      "lineage": "glyph-density live renders",
+      "thesis": "His portrait rendered live as characters.",
+      "palette": [
+        "#000000",
+        "#33ff66"
+      ],
+      "materials": [
+        "monospace grid",
+        "phosphor"
+      ],
+      "viewport": "Portrait as glyphs, terminal prompt below.",
+      "case": "The coder costume the old site already wore.",
+      "kept": "Density as tone.",
+      "risk": "Hacker cliché.",
+      "hero": "https://impeccable.style/worlds/cards/medium-native-ascii-live-scene-render-hero.webp"
+    }
+  ],
+  "reroll": {
+    "registers": [
+      "safer",
+      "bolder"
+    ]
+  },
+  "buildPath": {
+    "value": "code",
+    "toggle": false
+  },
+  "canon": true,
+  "canonCard": {
+    "kind": "canon",
+    "label": "The category standard",
+    "thesis": "A clean dark personal portfolio, executed impeccably.",
+    "palette": [
+      "#0e0f11",
+      "#f4f4f2",
+      "#e0a33a"
+    ],
+    "materials": [
+      "clean grid",
+      "portrait photo",
+      "project cards"
+    ],
+    "viewport": "Name and intro beside the portrait, then about, projects, challenges, contact.",
+    "risk": "Looks like many other student portfolios, by design."
+  },
+  "steer": true
+}

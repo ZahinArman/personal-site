@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-06T04:20:00Z",
+  "title": "Design System: Zahin Arman",
+  "extensions": {
+    "colorMeta": {
+      "plaster": { "role": "neutral", "displayName": "Plaster", "canonical": "oklch(91.7% 0.016 86.4)", "tonalRamp": ["#0C0B08", "#292620", "#49453C", "#6A665C", "#8D897F", "#B2ADA3", "#D4D1C9", "#F0EEE9"] },
+      "plaster-deep": { "role": "neutral", "displayName": "Deep Plaster", "canonical": "oklch(87.8% 0.020 84.6)", "tonalRamp": ["#0D0B07", "#2A261E", "#4A4439", "#6C6559", "#8F887B", "#B4ADA0", "#D5D0C7", "#F1EEE8"] },
+      "niche": { "role": "neutral", "displayName": "Niche Shadow", "canonical": "oklch(84.4% 0.024 84.6)", "tonalRamp": ["#0D0B07", "#2B261C", "#4B4437", "#6C6557", "#908879", "#B5AD9E", "#D6D0C5", "#F2EEE7"] },
+      "ash": { "role": "neutral", "displayName": "Ash", "canonical": "oklch(75.9% 0.025 85.8)", "tonalRamp": ["#0D0B06", "#2B261B", "#4B4436", "#6D6556", "#908878", "#B5AD9C", "#D6D0C4", "#F2EEE6"] },
+      "rule": { "role": "neutral", "displayName": "Earth Rule", "canonical": "oklch(81.3% 0.024 84.6)", "tonalRamp": ["#0D0B07", "#2B261C", "#4B4437", "#6C6557", "#908879", "#B5AD9D", "#D6D0C5", "#F2EEE7"] },
+      "pine": { "role": "secondary", "displayName": "Pine", "canonical": "oklch(45.5% 0.020 70.2)", "tonalRamp": ["#0E0B07", "#2B251E", "#4C433A", "#6E645A", "#91877D", "#B6ACA1", "#D7D0C7", "#F2EEE8"] },
+      "pine-top": { "role": "secondary", "displayName": "Pine Edge", "canonical": "oklch(52.8% 0.025 69.5)", "tonalRamp": ["#0E0A07", "#2D251C", "#4E4337", "#706457", "#938779", "#B9AC9D", "#D9CFC5", "#F3EDE7"] },
+      "ink": { "role": "neutral", "displayName": "Bronze Ink", "canonical": "oklch(23.2% 0.006 78.2)", "tonalRamp": ["#0C0B0A", "#282624", "#474541", "#686662", "#8B8985", "#B0ADA9", "#D2D1CE", "#EFEEEC"] },
+      "ink-2": { "role": "neutral", "displayName": "Ink Second", "canonical": "oklch(39.3% 0.013 76.5)", "tonalRamp": ["#0D0B09", "#292621", "#49443D", "#6B655E", "#8E8880", "#B3ADA5", "#D4D0CA", "#F1EEEA"] },
+      "ink-3": { "role": "neutral", "displayName": "Ink Third", "canonical": "oklch(50.6% 0.019 79.3)", "tonalRamp": ["#0D0B07", "#2A261E", "#4B443A", "#6C655A", "#8F887C", "#B5ADA1", "#D6D0C7", "#F1EEE8"] },
+      "iris": { "role": "primary", "displayName": "Iris", "canonical": "oklch(42.4% 0.115 264.7)", "tonalRamp": ["#030920", "#102252", "#254082", "#4563A7", "#6687CF", "#8AADF7", "#B7D1FF", "#DEEFFF"] },
+      "iris-ink": { "role": "primary", "displayName": "Iris Ink", "canonical": "oklch(95.9% 0.010 87.5)", "tonalRamp": ["#0C0B09", "#282622", "#47453F", "#686660", "#8C8983", "#B0AEA7", "#D3D1CC", "#F0EEEB"] },
+      "iris-soft": { "role": "primary", "displayName": "Iris Wash", "canonical": "rgba(46, 74, 140, 0.12)", "tonalRamp": ["#030920", "#102252", "#254082", "#4563A7", "#6687CF", "#8AADF7", "#B7D1FF", "#DEEFFF"] },
+      "paper": { "role": "neutral", "displayName": "Rice Paper", "canonical": "oklch(95.3% 0.013 86.8)", "tonalRamp": ["#0C0B09", "#292621", "#48453D", "#69665E", "#8C8981", "#B1AEA5", "#D3D1CB", "#F0EEEA"] },
+      "plaster-evening": { "role": "neutral", "displayName": "Plaster, lamp off", "canonical": "#1C1A17", "tonalRamp": ["#0C0B08", "#292620", "#49453C", "#6A665C", "#8D897F", "#B2ADA3", "#D4D1C9", "#F0EEE9"] },
+      "plaster-deep-evening": { "role": "neutral", "displayName": "Deep Plaster, lamp off", "canonical": "#24211D", "tonalRamp": ["#0D0B07", "#2A261E", "#4A4439", "#6C6559", "#8F887B", "#B4ADA0", "#D5D0C7", "#F1EEE8"] },
+      "niche-evening": { "role": "neutral", "displayName": "Niche Shadow, lamp off", "canonical": "#12110F", "tonalRamp": ["#0D0B07", "#2B261C", "#4B4437", "#6C6557", "#908879", "#B5AD9E", "#D6D0C5", "#F2EEE7"] },
+      "ash-evening": { "role": "neutral", "displayName": "Ash, lamp off", "canonical": "#5A5348", "tonalRamp": ["#0D0B06", "#2B261B", "#4B4436", "#6D6556", "#908878", "#B5AD9C", "#D6D0C4", "#F2EEE6"] },
+      "rule-evening": { "role": "neutral", "displayName": "Earth Rule, lamp off", "canonical": "#38332D", "tonalRamp": ["#0D0B07", "#2B261C", "#4B4437", "#6C6557", "#908879", "#B5AD9D", "#D6D0C5", "#F2EEE7"] },
+      "pine-evening": { "role": "secondary", "displayName": "Pine, lamp off", "canonical": "#3A322A", "tonalRamp": ["#0E0B07", "#2B251E", "#4C433A", "#6E645A", "#91877D", "#B6ACA1", "#D7D0C7", "#F2EEE8"] },
+      "pine-top-evening": { "role": "secondary", "displayName": "Pine Edge, lamp off", "canonical": "#4A4035", "tonalRamp": ["#0E0A07", "#2D251C", "#4E4337", "#706457", "#938779", "#B9AC9D", "#D9CFC5", "#F3EDE7"] },
+      "ink-evening": { "role": "neutral", "displayName": "Plaster Ink", "canonical": "#ECE6DA", "tonalRamp": ["#0C0B0A", "#282624", "#474541", "#686662", "#8B8985", "#B0ADA9", "#D2D1CE", "#EFEEEC"] },
+      "ink-2-evening": { "role": "neutral", "displayName": "Ink Second, lamp off", "canonical": "#C9C1B3", "tonalRamp": ["#0D0B09", "#292621", "#49443D", "#6B655E", "#8E8880", "#B3ADA5", "#D4D0CA", "#F1EEEA"] },
+      "ink-3-evening": { "role": "neutral", "displayName": "Ink Third, lamp off", "canonical": "#A39A8B", "tonalRamp": ["#0D0B07", "#2A261E", "#4B443A", "#6C655A", "#8F887C", "#B5ADA1", "#D6D0C7", "#F1EEE8"] },
+      "iris-evening": { "role": "primary", "displayName": "Lifted Iris", "canonical": "oklch(73.6% 0.095 267.2)", "tonalRamp": ["#050A1C", "#16234A", "#2E4277", "#4E649C", "#7087C3", "#93ACEB", "#BED0FD", "#E2EEFF"] },
+      "iris-ink-evening": { "role": "primary", "displayName": "Iris Ink, lamp off", "canonical": "#12110F", "tonalRamp": ["#0C0B09", "#282622", "#47453F", "#686660", "#8C8983", "#B0AEA7", "#D3D1CC", "#F0EEEB"] },
+      "iris-soft-evening": { "role": "primary", "displayName": "Iris Wash, lamp off", "canonical": "rgba(143, 168, 230, 0.14)", "tonalRamp": ["#050A1C", "#16234A", "#2E4277", "#4E649C", "#7087C3", "#93ACEB", "#BED0FD", "#E2EEFF"] },
+      "paper-evening": { "role": "neutral", "displayName": "Rice Paper, lamp off", "canonical": "#2A2622", "tonalRamp": ["#0C0B09", "#292621", "#48453D", "#69665E", "#8C8981", "#B1AEA5", "#D3D1CB", "#F0EEEA"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The name in the hero only; contact heading is a sibling at clamp(3rem, 6.4vw, 5.6rem). Phones: clamp(2.9rem, 14vw, 4.6rem)." },
+      "headline": { "displayName": "Headline", "purpose": "Section headings, balanced wrap." },
+      "title": { "displayName": "Title", "purpose": "Project, challenge and channel names in Gilda, 21 to 28px." },
+      "lead": { "displayName": "Lead", "purpose": "The hero's one-line declaration; the email address uses the same voice at clamp(1.4rem, 2.4vw, 2rem)." },
+      "body": { "displayName": "Body", "purpose": "Reading text, 16px under 900px, capped at 40 to 54ch." },
+      "label": { "displayName": "Label", "purpose": "Uppercase tracked group headings, buttons and nav links (0.24em). Never a kicker above a headline." },
+      "greeting": { "displayName": "Arabic Greeting", "purpose": "Amiri for the salam on the hanging scroll only; 18px on phones." }
+    },
+    "shadows": [
+      { "name": "recess", "value": "inset 22px 26px 30px -18px rgba(0, 0, 0, .34)", "purpose": "Back wall of the portrait niche, lit from the upper right." },
+      { "name": "hang", "value": "0 10px 18px -12px rgba(0, 0, 0, .3)", "purpose": "Scroll paper hanging off the wall." },
+      { "name": "shelf", "value": "inset 0 1px 0 rgba(255, 255, 255, .12), 0 -14px 24px -16px rgba(0, 0, 0, .35)", "purpose": "Shelf lip highlight and the shade it throws up onto the wall." },
+      { "name": "iris-glow", "value": "0 8px 20px -10px (iris at 70%)", "purpose": "Hover halo under the solid button only." },
+      { "name": "live-halo", "value": "0 0 0 4px var(--iris-soft)", "purpose": "Ring around the live dot." }
+    ],
+    "motion": [
+      { "name": "ease", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "House ease for every positional or reveal transition." },
+      { "name": "state", "value": "0.25s", "purpose": "Button lift, colour swaps, nav colour." },
+      { "name": "row", "value": "0.3s to 0.35s", "purpose": "Row hover fill, channel indent, project lift, menu overlay fade." },
+      { "name": "draw", "value": "0.45s", "purpose": "Underlines drawing in under links." },
+      { "name": "theme", "value": "0.5s", "purpose": "Day to evening crossfade on ground, rail and shelf." },
+      { "name": "stem", "value": "0.6s", "purpose": "Stem dot gliding to the current section." },
+      { "name": "frame-zoom", "value": "0.7s", "purpose": "Project screenshot scaling to 1.03 inside its frame." },
+      { "name": "reduced", "value": "0.01ms", "purpose": "prefers-reduced-motion: all transitions collapse, smooth scroll off." }
+    ],
+    "breakpoints": [
+      { "name": "compact", "value": "1180px" },
+      { "name": "phone", "value": "900px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Solid Button",
+      "kind": "button",
+      "refersTo": "button-solid",
+      "description": "The one primary action on a screen: iris fill, square, tracked label, drawn arrow.",
+      "html": "<a class=\"ds-btn ds-btn-solid\" href=\"#\"><span>Watch on YouTube</span><svg class=\"ds-arrow\" viewBox=\"0 0 24 12\" aria-hidden=\"true\"><path d=\"M0 6h22M17 1l5 5-5 5\"/></svg></a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; gap: 18px; padding: 16px 26px 16px 28px; text-decoration: none; font: 500 12px/1 var(--f-body, 'Hanken Grotesk', sans-serif); letter-spacing: 0.22em; text-transform: uppercase; border: 1px solid var(--ink, #1F1D1A); border-radius: 0; transition: transform .25s cubic-bezier(0.16,1,0.3,1), background-color .25s, color .25s, box-shadow .25s; } .ds-btn-solid { background: var(--iris, #2E4A8C); border-color: var(--iris, #2E4A8C); color: var(--iris-ink, #F4F1EA); } .ds-btn-solid:hover { transform: translateY(-2px); box-shadow: 0 8px 20px -10px rgba(46,74,140,.7); } .ds-btn:active { transform: translateY(0) scale(.98); } .ds-btn:focus-visible { outline: 2px solid var(--iris, #2E4A8C); outline-offset: 3px; } .ds-arrow { width: 22px; height: 12px; fill: none; stroke: currentColor; stroke-width: 1.3; transition: transform .4s cubic-bezier(0.16,1,0.3,1); } .ds-btn:hover .ds-arrow { transform: translateX(4px); }"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "button-line",
+      "description": "Secondary action: 1px ink stroke that fills with ink on hover.",
+      "html": "<a class=\"ds-btn-line\" href=\"#\"><span>See my projects</span><svg class=\"ds-arrow\" viewBox=\"0 0 24 12\" aria-hidden=\"true\"><path d=\"M0 6h22M17 1l5 5-5 5\"/></svg></a>",
+      "css": ".ds-btn-line { display: inline-flex; align-items: center; gap: 18px; padding: 16px 26px 16px 28px; text-decoration: none; font: 500 12px/1 var(--f-body, 'Hanken Grotesk', sans-serif); letter-spacing: 0.22em; text-transform: uppercase; background: transparent; color: var(--ink, #1F1D1A); border: 1px solid var(--ink, #1F1D1A); border-radius: 0; transition: transform .25s cubic-bezier(0.16,1,0.3,1), background-color .25s, color .25s; } .ds-btn-line:hover { background: var(--ink, #1F1D1A); color: var(--plaster, #E8E3D8); transform: translateY(-2px); } .ds-btn-line:active { transform: translateY(0) scale(.98); } .ds-btn-line:focus-visible { outline: 2px solid var(--iris, #2E4A8C); outline-offset: 3px; } .ds-arrow { width: 22px; height: 12px; fill: none; stroke: currentColor; stroke-width: 1.3; transition: transform .4s cubic-bezier(0.16,1,0.3,1); } .ds-btn-line:hover .ds-arrow { transform: translateX(4px); }"
+    },
+    {
+      "name": "Rail Nav with Stem",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Signature: tracked section links beside a hairline stem whose dot glides to the current section.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-stem\"><span class=\"ds-stem-dot\"></span></span><ul><li><a href=\"#\" aria-current=\"true\">Home</a></li><li><a href=\"#\">About</a></li><li><a href=\"#\">Tools</a></li><li><a href=\"#\">Projects</a></li></ul></nav>",
+      "css": ".ds-nav { position: relative; padding-left: 26px; } .ds-nav ul { list-style: none; margin: 0; padding: 0; } .ds-stem { position: absolute; left: 3px; top: 6px; bottom: 6px; width: 1px; background: var(--rule, #C9C1B1); } .ds-stem-dot { position: absolute; left: -4px; top: 0; width: 9px; height: 9px; border-radius: 50%; background: var(--ink, #1F1D1A); transform: translateY(var(--dot-y, 8px)); transition: transform .6s cubic-bezier(0.16,1,0.3,1); } .ds-nav li + li { margin-top: 22px; } .ds-nav a { display: inline-block; text-decoration: none; font: 500 12px/1.6 var(--f-body, 'Hanken Grotesk', sans-serif); letter-spacing: 0.24em; text-transform: uppercase; color: var(--ink-3, #6B6459); transition: color .25s, transform .3s cubic-bezier(0.16,1,0.3,1); } .ds-nav a:hover { color: var(--ink, #1F1D1A); transform: translateX(3px); } .ds-nav a[aria-current=\"true\"] { color: var(--ink, #1F1D1A); } .ds-nav a:focus-visible { outline: 2px solid var(--iris, #2E4A8C); outline-offset: 3px; }"
+    },
+    {
+      "name": "Challenge Row",
+      "kind": "custom",
+      "refersTo": "challenge-span",
+      "description": "Ruled row: outlined day-count box, Gilda name, goal, live state; iris wash on hover.",
+      "html": "<ol class=\"ds-rows\"><li class=\"ds-ch\"><div class=\"ds-ch-span\"><span class=\"ds-ch-n\">60</span><span class=\"ds-ch-u\">days</span></div><div><h3 class=\"ds-ch-name\">Misogi 2026</h3><p class=\"ds-ch-goal\">Earn $1,000 freelancing in 60 days</p></div><p class=\"ds-ch-state\"><span class=\"ds-live\"></span>In progress</p></li></ol>",
+      "css": ".ds-rows { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink, #1F1D1A); } .ds-ch { display: grid; grid-template-columns: 112px minmax(0,1fr) auto; gap: 28px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--rule, #C9C1B1); transition: background-color .3s; } .ds-ch:hover { background: var(--iris-soft, rgba(46,74,140,.12)); } .ds-ch-span { border: 1px solid var(--ink, #1F1D1A); width: 88px; height: 72px; margin-left: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; } .ds-ch-n { font-family: var(--f-display, 'Gilda Display', serif); font-size: 32px; line-height: 1; } .ds-ch-u { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-3, #6B6459); margin-top: 6px; } .ds-ch-name { margin: 0; font-family: var(--f-display, 'Gilda Display', serif); font-weight: 400; font-size: 26px; line-height: 1.15; } .ds-ch-goal { margin: 2px 0 0; color: var(--ink-2, #4A453E); } .ds-ch-state { margin: 0; display: inline-flex; align-items: center; gap: 10px; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-2, #4A453E); padding-right: 16px; } .ds-live { width: 7px; height: 7px; border-radius: 50%; background: var(--iris, #2E4A8C); box-shadow: 0 0 0 4px var(--iris-soft, rgba(46,74,140,.12)); }"
+    },
+    {
+      "name": "Channel Row",
+      "kind": "custom",
+      "refersTo": "list-row-hover",
+      "description": "Ruled link row: logo, Gilda name, handle; indents and takes the iris wash on hover.",
+      "html": "<ul class=\"ds-channels\"><li><a href=\"#\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"2\" y=\"5\" width=\"20\" height=\"14\" rx=\"4\" fill=\"#FF0000\"/><path d=\"M10 9l5 3-5 3z\" fill=\"#fff\"/></svg><span class=\"ds-ch-nm\">YouTube</span><span class=\"ds-ch-h\">@zahinarman24662</span></a></li></ul>",
+      "css": ".ds-channels { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule, #C9C1B1); } .ds-channels a { display: grid; grid-template-columns: 28px 1fr auto; align-items: center; gap: 18px; padding: 20px 4px; border-bottom: 1px solid var(--rule, #C9C1B1); text-decoration: none; color: var(--ink, #1F1D1A); transition: padding .35s cubic-bezier(0.16,1,0.3,1), background-color .3s; } .ds-channels a:hover { padding-left: 14px; background: var(--iris-soft, rgba(46,74,140,.12)); } .ds-channels a:focus-visible { outline: 2px solid var(--iris, #2E4A8C); outline-offset: 3px; } .ds-ch-nm { font-family: var(--f-display, 'Gilda Display', serif); font-size: 22px; } .ds-ch-h { font-size: 14px; color: var(--ink-3, #6B6459); }"
+    },
+    {
+      "name": "Email Link",
+      "kind": "custom",
+      "refersTo": "button-solid",
+      "description": "Gilda in iris on a 1px underline, arrow slides on hover.",
+      "html": "<a class=\"ds-mail\" href=\"#\"><span>Write me an email</span><svg class=\"ds-mail-arrow\" viewBox=\"0 0 24 12\" aria-hidden=\"true\"><path d=\"M0 6h22M17 1l5 5-5 5\"/></svg></a>",
+      "css": ".ds-mail { display: inline-flex; align-items: center; gap: 18px; text-decoration: none; font-family: var(--f-display, 'Gilda Display', serif); font-size: 2rem; color: var(--iris, #2E4A8C); padding-bottom: 6px; background: linear-gradient(currentColor, currentColor) 0 100% / 100% 1px no-repeat; } .ds-mail:focus-visible { outline: 2px solid var(--iris, #2E4A8C); outline-offset: 3px; } .ds-mail-arrow { width: 30px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.3; transition: transform .4s cubic-bezier(0.16,1,0.3,1); } .ds-mail:hover .ds-mail-arrow { transform: translateX(6px); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Tokonoma Alcove",
+    "overview": "The page is a plaster wall with one recess in it. A single person stands in that niche on a pine shelf, a narrow Arabic scroll hangs beside him, and everything else is empty wall, hairline joints and a few lines of bronze ink. Composition is placed off-centre and let breathe; empty plaster is a material, not leftover space. The world holds two lights: a warm day plaster and an evening theme that is the same alcove with the lamp off (bronze-dark ground, plaster-coloured ink, iris lifted to stay legible).\n\nDensity is low and editorial. Content sits on 1px rules rather than inside boxes: tool groups split by vertical hairlines, projects and challenges stacked as ruled rows, channels as a ruled list. Type does the hierarchy work, with a high-contrast display serif against a quiet grotesque and wide-tracked uppercase labels. The one accent, iris blue, appears only where something can be acted on or is live right now.\n\nThe world rejects the dark-neon developer portfolio: gradient headings, skill bars and percentage meters, equal card grids.",
+    "keyCharacteristics": [
+      "Grained plaster ground (tiled `plaster.svg` fractal-noise texture over the theme colour) on body, rail and niche.",
+      "A fixed left rail with a vertical stem whose dot glides to the section in view.",
+      "Pine-wood shelf band (grained `pine.svg`) as the hero's floor.",
+      "Square corners everywhere; circles only for dots.",
+      "Iris as the single accent, reserved for actions and live state.",
+      "Day and evening themes swap every colour token; layout, type and motion are shared."
+    ],
+    "rules": [
+      { "name": "The One Accent Rule", "body": "Iris is the only chromatic colour, and it means \"act here\" or \"live now\". It is never used for decoration, headings, or section colour.", "section": "colors" },
+      { "name": "The Two Lamps Rule", "body": "Every colour is declared twice, day and evening, under the same token name. A new surface that hardcodes a colour outside the token set breaks the evening theme.", "section": "colors" },
+      { "name": "The Ink Floor Rule", "body": "Ink Third is already at the contrast floor on plaster; it does not go on Deep Plaster, Niche or Paper, and nothing lighter than it carries text.", "section": "colors" },
+      { "name": "The One Weight Serif Rule", "body": "Gilda Display is only ever set at 400. Hierarchy comes from size and space, never from bolding the serif.", "section": "typography" },
+      { "name": "The Labels Name Groups Rule", "body": "Tracked uppercase labels head a group of content (a column, a tool group, a list). They do not sit above a section headline as a kicker.", "section": "typography" },
+      { "name": "The Lit Object Rule", "body": "A shadow is only allowed when it describes the alcove's light on a real object (recess, hanging paper, shelf) or answers a hover on the primary action. Cards, rows and frames stay flat on their hairlines.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do take every colour from the token set so both day and evening themes resolve.",
+      "Do separate content with 1px Earth Rule hairlines and space, not boxes or fills.",
+      "Do keep iris for actions, links that act, focus and live state, and nothing else.",
+      "Do set every heading, name and quotation in Gilda Display at 400; set body and labels in Hanken Grotesk.",
+      "Do use the drawn SVG arrow on calls to action and let it slide right on hover.",
+      "Do move with the house ease `cubic-bezier(0.16, 1, 0.3, 1)` and honour reduced motion (transitions collapse to near zero, smooth scrolling off).",
+      "Do keep layouts unequal and off-centre, with empty plaster as part of the composition."
+    ],
+    "donts": [
+      "Don't add gradient headings, skill bars, percentage meters or equal card grids.",
+      "Don't round corners on buttons, frames or containers; circles are for dots only.",
+      "Don't add drop shadows to cards, rows or frames; shadows describe the alcove's light on real objects.",
+      "Don't introduce a second accent colour or use iris decoratively.",
+      "Don't bold the display serif or use it in place of the label style for small text.",
+      "Don't put a tracked uppercase label above a section headline as a kicker.",
+      "Don't set Ink Third text on Deep Plaster, Niche or Paper; it is already at the contrast floor on Plaster."
+    ]
+  }
+}

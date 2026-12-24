@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="day">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zahin Arman: student, teacher, editor, builder</title>
+  <meta name="description" content="Zahin Arman: Computer Science student at East West University, ICT teacher for HSC students, video editor and builder of small productivity apps.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#E8E3D8">
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('theme'); } catch (e) {}
+      var q = (location.search.match(/theme=(day|evening)/) || [])[1];
+      var t = q || saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'evening' : 'day');
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri&family=Gilda+Display&family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="icon" href="assets/images/portrait.jpg">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Side rail (desktop) / top bar (mobile) -->
+  <header class="rail" id="rail">
+    <div class="rail__inner">
+      <a class="mark" href="#top" aria-label="Zahin Arman, back to top">
+        <span class="mark__name">Zahin</span>
+        <span class="mark__sub">Student &middot; Teacher &middot; Editor</span>
+      </a>
+
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">
+        <span class="menu-btn__label">Menu</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Sections">
+        <span class="stem" aria-hidden="true"><span class="stem__dot" id="stemDot"></span></span>
+        <ul>
+          <li><a href="#top" data-spy="top">Home</a></li>
+          <li><a href="#about" data-spy="about">About</a></li>
+          <li><a href="#tools" data-spy="tools">Tools</a></li>
+          <li><a href="#projects" data-spy="projects">Projects</a></li>
+          <li><a href="#now" data-spy="now">Now</a></li>
+          <li><a href="#contact" data-spy="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="rail__foot">
+        <a class="note" href="#now">
+          <span class="note__title">Misogi 2026</span>
+          <span class="note__line">$1,000 in 60 days <svg class="arrow" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg></span>
+        </a>
+        <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch theme">
+          <span class="theme-btn__dot" aria-hidden="true"></span>
+          <span class="theme-btn__text" id="themeText">Evening</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero: the alcove -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__field">
+        <div class="hero__text">
+          <p class="greeting-inline" lang="ar" dir="rtl">السَّلَامُ عَلَيْكُمْ</p>
+          <h1 id="hero-title" class="display">Zahin Arman</h1>
+          <p class="hero__lead">I build. I learn. I edit.</p>
+          <p class="hero__body">Computer Science student at East West University, ICT teacher for HSC students, and a video editor who likes calm storytelling. Teaching by day, creating by night.</p>
+          <div class="actions">
+            <a class="btn btn--solid" href="https://www.youtube.com/@zahinarman24662" target="_blank" rel="noopener">
+              <span>Watch on YouTube</span>
+              <svg class="arrow" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg>
+            </a>
+            <a class="btn btn--line" href="#projects">
+              <span>See my projects</span>
+              <svg class="arrow" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="alcove" aria-hidden="false">
+          <figure class="scroll" aria-label="Assalamu Alaikum">
+            <span class="scroll__rod"></span>
+            <span class="scroll__paper">
+              <span class="scroll__ar" lang="ar" dir="rtl">السَّلَامُ<br>عَلَيْكُمْ</span>
+              <span class="scroll__rule"></span>
+              <span class="scroll__en">Assalamu Alaikum</span>
+            </span>
+            <span class="scroll__rod"></span>
+          </figure>
+          <div class="niche">
+            <img src="assets/images/portrait.jpg" alt="Zahin Arman in a white shirt, standing in front of a grey sea" width="1008" height="1008" fetchpriority="high">
+          </div>
+        </div>
+      </div>
+      <div class="shelf" aria-hidden="true"></div>
+    </section>
+
+    <!-- About -->
+    <section class="sec about" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <h2 id="about-title" class="h2">About me</h2>
+        <div class="about__grid">
+          <blockquote class="about__quote">
+            <p>Calm over chaos.<br>Routine over randomness.</p>
+          </blockquote>
+          <div class="about__cols">
+            <div class="about__col">
+              <h3 class="label">The basics</h3>
+              <p>Born in Dhaka. Raised between a village and the city. Ten years in one school taught me consistency. Now studying Computer Science at East West University.</p>
+            </div>
+            <div class="about__col">
+              <h3 class="label">The work</h3>
+              <p>ICT teacher for HSC students. Video editor who loves the calm storytelling style. Content creator documenting the journey. Freelancer chasing a $1K misogi.</p>
+            </div>
+            <div class="about__col">
+              <h3 class="label">The philosophy</h3>
+              <p>Growth through small, consistent actions. Faith as foundation. Dark mode advocate. Influenced by <cite>Siddhartha</cite>.</p>
+            </div>
+          </div>
+        </div>
+        <div class="interests">
+          <h3 class="label">Interests</h3>
+          <ul class="interests__list">
+            <li>Gaming</li><li>Anime</li><li>Calisthenics</li><li>Self-improvement</li><li>Tech</li><li>Editing</li><li>Teaching</li><li>Guitar</li><li>Music</li><li>Faith</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools -->
+    <section class="sec tools" id="tools" aria-labelledby="tools-title">
+      <div class="wrap">
+        <h2 id="tools-title" class="h2">Tools I work with</h2>
+        <div class="tools__grid">
+          <div class="tools__group">
+            <h3 class="label">Editing</h3>
+            <ul class="toollist">
+              <li><img src="assets/icons/premiere.svg" alt="" width="28" height="28"><span>Premiere Pro</span></li>
+              <li><img src="assets/icons/after-effects.svg" alt="" width="28" height="28"><span>After Effects</span></li>
+            </ul>
+          </div>
+          <div class="tools__group">
+            <h3 class="label">Code</h3>
+            <ul class="toollist">
+              <li><img src="assets/icons/python.svg" alt="" width="28" height="28"><span>Python</span></li>
+              <li><img src="assets/icons/c-plusplus.svg" alt="" width="28" height="28"><span>C / C++</span></li>
+              <li><img src="assets/icons/java.svg" alt="" width="28" height="28"><span>Java</span></li>
+              <li><img src="assets/icons/visual-studio-code.svg" alt="" width="28" height="28"><span>VS Code</span></li>
+            </ul>
+          </div>
+          <div class="tools__group">
+            <h3 class="label">Beyond code</h3>
+            <ul class="plainlist">
+              <li>Teaching</li>
+              <li>Public speaking</li>
+              <li>Guitar</li>
+              <li>Music production</li>
+            </ul>
+          </div>
+          <div class="tools__group tools__setup">
+            <h3 class="label">Current setup</h3>
+            <dl class="setup">
+              <div><dt>CPU / GPU</dt><dd>Ryzen 5600 + RTX 4060</dd></div>
+              <div><dt>Memory</dt><dd>32GB DDR4</dd></div>
+              <div><dt>Storage</dt><dd>500GB</dd></div>
+              <div><dt>Saving for</dt><dd>Mac mini M4</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="sec projects" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="sec__head">
+          <h2 id="projects-title" class="h2">Things I've built</h2>
+          <p class="sec__intro">Small apps that solved a real problem for me, and helped me level up as a developer.</p>
+        </div>
+        <div class="projects__grid">
+          <article class="proj proj--lead">
+            <a class="proj__frame" href="https://blosroutine.netlify.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img src="assets/images/projects/blos-routine.jpg" alt="" loading="lazy" width="1280" height="800">
+            </a>
+            <div class="proj__meta">
+              <h3 class="proj__name"><a href="https://blosroutine.netlify.app/" target="_blank" rel="noopener">Blos Routine</a></h3>
+              <p class="proj__desc">A focused routine planner for consistent daily execution.</p>
+              <p class="proj__tag"><span class="live-dot" aria-hidden="true"></span>Productivity &middot; Live</p>
+            </div>
+          </article>
+
+          <div class="projects__side">
+            <article class="proj proj--row">
+              <a class="proj__frame" href="https://emberfocus.netlify.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img src="assets/images/projects/ember-focus.jpg" alt="" loading="lazy" width="800" height="500">
+              </a>
+              <div class="proj__meta">
+                <h3 class="proj__name"><a href="https://emberfocus.netlify.app/" target="_blank" rel="noopener">Ember Focus</a></h3>
+                <p class="proj__desc">A distraction-resistant workspace for deep, high-value work.</p>
+                <p class="proj__tag"><span class="live-dot" aria-hidden="true"></span>Focus system &middot; Live</p>
+              </div>
+            </article>
+            <article class="proj proj--row">
+              <a class="proj__frame" href="https://coding-tracker-zahinnprojects.netlify.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img src="assets/images/projects/coding-tracker.jpg" alt="" loading="lazy" width="800" height="500">
+              </a>
+              <div class="proj__meta">
+                <h3 class="proj__name"><a href="https://coding-tracker-zahinnprojects.netlify.app/" target="_blank" rel="noopener">Coding Tracker</a></h3>
+                <p class="proj__desc">Tracks coding activity to measure momentum over time.</p>
+                <p class="proj__tag"><span class="live-dot" aria-hidden="true"></span>Dev workflow &middot; Live</p>
+              </div>
+            </article>
+            <article class="proj proj--row">
+              <a class="proj__frame" href="https://habit-project-tracker-zahinprojects.netlify.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                <img src="assets/images/projects/habit-tracker.jpg" alt="" loading="lazy" width="800" height="500">
+              </a>
+              <div class="proj__meta">
+                <h3 class="proj__name"><a href="https://habit-project-tracker-zahinprojects.netlify.app/" target="_blank" rel="noopener">Habit Project Tracker</a></h3>
+                <p class="proj__desc">A project-oriented habit tracker for building streaks with accountability.</p>
+                <p class="proj__tag"><span class="live-dot" aria-hidden="true"></span>Habit engine &middot; Live</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Now: active challenges -->
+    <section class="sec now" id="now" aria-labelledby="now-title">
+      <div class="wrap">
+        <div class="sec__head">
+          <h2 id="now-title" class="h2">What I'm working on now</h2>
+          <p class="sec__intro">Challenges I'm running in public. Small, consistent actions, counted.</p>
+        </div>
+        <ol class="challenges">
+          <li class="ch">
+            <div class="ch__span"><span class="ch__n">60</span><span class="ch__u">days</span></div>
+            <div class="ch__body"><h3 class="ch__name">Misogi 2026</h3><p class="ch__goal">Earn $1,000 freelancing in 60 days</p></div>
+            <p class="ch__state"><span class="live-dot" aria-hidden="true"></span>In progress</p>
+          </li>
+          <li class="ch">
+            <div class="ch__span"><span class="ch__n">60</span><span class="ch__u">days</span></div>
+            <div class="ch__body"><h3 class="ch__name">Edit Challenge</h3><p class="ch__goal">169 videos edited in 60 days</p></div>
+            <p class="ch__state"><span class="live-dot" aria-hidden="true"></span>Active</p>
+          </li>
+          <li class="ch">
+            <div class="ch__span"><span class="ch__n">30</span><span class="ch__u">days</span></div>
+            <div class="ch__body"><h3 class="ch__name">Prayer Streak</h3><p class="ch__goal">All five salats, every day for 30 days</p></div>
+            <p class="ch__state"><span class="live-dot" aria-hidden="true"></span>Active</p>
+          </li>
+          <li class="ch">
+            <div class="ch__span ch__span--open" aria-hidden="true"></div>
+            <div class="ch__body"><h3 class="ch__name">Calisthenics</h3><p class="ch__goal">Build functional strength</p></div>
+            <p class="ch__state"><span class="live-dot" aria-hidden="true"></span>Daily</p>
+          </li>
+          <li class="ch">
+            <div class="ch__span ch__span--open" aria-hidden="true"></div>
+            <div class="ch__body"><h3 class="ch__name">Quran Journey</h3><p class="ch__goal">Finish reading the entire Quran</p></div>
+            <p class="ch__state"><span class="live-dot" aria-hidden="true"></span>In progress</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="sec contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact__wrap">
+        <div class="contact__main">
+          <h2 id="contact-title" class="h2 contact__title">Say salam</h2>
+          <p class="contact__lead">Freelance work, collaborations, or just to talk tech.</p>
+          <a class="mail" id="mailLink" href="#contact" data-u="jahinarman1234" data-d="gmail.com">
+            <span class="mail__text" id="mailText">Write me an email</span>
+            <svg class="arrow" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg>
+          </a>
+        </div>
+        <ul class="channels" aria-label="Find me elsewhere">
+          <li><a href="https://www.youtube.com/@zahinarman24662" target="_blank" rel="noopener"><img src="assets/icons/youtube.svg" alt="" width="24" height="17"><span class="channels__name">YouTube</span><span class="channels__handle">@zahinarman24662</span></a></li>
+          <li><a href="https://github.com/ZahinArman" target="_blank" rel="noopener"><img class="ink" src="assets/icons/github.svg" alt="" width="24" height="24"><span class="channels__name">GitHub</span><span class="channels__handle">ZahinArman</span></a></li>
+          <li><a href="https://www.instagram.com/zan_edts_in_24662/" target="_blank" rel="noopener"><img src="assets/icons/instagram.svg" alt="" width="24" height="24"><span class="channels__name">Instagram</span><span class="channels__handle">zan_edts_in_24662</span></a></li>
+          <li><a href="https://www.facebook.com/zahin.cs/" target="_blank" rel="noopener"><img src="assets/icons/facebook.svg" alt="" width="24" height="24"><span class="channels__name">Facebook</span><span class="channels__handle">zahin.cs</span></a></li>
+        </ul>
+      </div>
+      <footer class="foot">
+        <div class="wrap foot__row">
+          <p>&copy; 2026 Zahin Arman. Built with intention.</p>
+          <p class="foot__quote">&ldquo;Growth comes from small, consistent actions.&rdquo;</p>
+          <p class="foot__tm">Product names and logos are trademarks of their owners.</p>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

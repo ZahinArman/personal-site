@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-05T22:47:04.109Z",
+  "title": "Design System: Zahin Arman, Grey Sea",
+  "extensions": {
+    "colorMeta": {
+      "sun": {
+        "role": "primary",
+        "displayName": "Sun Behind Cloud",
+        "canonical": "oklch(75.6% 0.137 77)",
+        "tonalRamp": [
+          "#190600",
+          "#3E1A00",
+          "#653500",
+          "#8B5300",
+          "#AF7500",
+          "#D09A40",
+          "#EDC17E",
+          "#FFEAC1"
+        ]
+      },
+      "sky": {
+        "role": "neutral",
+        "displayName": "Overcast Sky",
+        "canonical": "oklch(89.5% 0.005 228)",
+        "tonalRamp": [
+          "#0A0B0C",
+          "#232526",
+          "#404244",
+          "#5E6263",
+          "#7F8385",
+          "#A2A6A7",
+          "#C7CACB",
+          "#EDEFF0"
+        ]
+      },
+      "mist": {
+        "role": "neutral",
+        "displayName": "Sea Mist",
+        "canonical": "oklch(80.8% 0.008 241)",
+        "tonalRamp": [
+          "#0A0B0D",
+          "#232528",
+          "#3F4345",
+          "#5D6265",
+          "#7E8387",
+          "#A1A6A9",
+          "#C6CACC",
+          "#ECEFF1"
+        ]
+      },
+      "slate": {
+        "role": "neutral",
+        "displayName": "Slate Swell",
+        "canonical": "oklch(43.5% 0.011 243)",
+        "tonalRamp": [
+          "#090B0D",
+          "#222629",
+          "#3E4347",
+          "#5C6267",
+          "#7D8389",
+          "#A0A6AB",
+          "#C5CACE",
+          "#ECEFF2"
+        ]
+      },
+      "deep": {
+        "role": "neutral",
+        "displayName": "Deep Water",
+        "canonical": "oklch(21.2% 0.008 248)",
+        "tonalRamp": [
+          "#0A0B0D",
+          "#232528",
+          "#3F4245",
+          "#5E6265",
+          "#7F8387",
+          "#A2A5A9",
+          "#C6C9CC",
+          "#EDEFF1"
+        ]
+      },
+      "foam": {
+        "role": "neutral",
+        "displayName": "Foam",
+        "canonical": "oklch(95.4% 0.003 228)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#242526",
+          "#414243",
+          "#606162",
+          "#818383",
+          "#A4A5A6",
+          "#C8C9CA",
+          "#EEEEEF"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(21.2% 0.008 248)",
+        "tonalRamp": [
+          "#0A0B0D",
+          "#232528",
+          "#3F4245",
+          "#5E6265",
+          "#7F8387",
+          "#A2A5A9",
+          "#C6C9CC",
+          "#EDEFF1"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Wet Stone",
+        "canonical": "oklch(38.3% 0.013 248)",
+        "tonalRamp": [
+          "#090B0E",
+          "#222629",
+          "#3D4348",
+          "#5C6268",
+          "#7D838A",
+          "#A0A6AC",
+          "#C5CACF",
+          "#EBEFF2"
+        ]
+      },
+      "muted-slate": {
+        "role": "neutral",
+        "displayName": "Slate Haze",
+        "canonical": "oklch(86.1% 0.008 241)",
+        "tonalRamp": [
+          "#0A0B0C",
+          "#232528",
+          "#3F4245",
+          "#5E6265",
+          "#7E8387",
+          "#A1A6A9",
+          "#C6CACC",
+          "#ECEFF1"
+        ]
+      },
+      "muted-deep": {
+        "role": "neutral",
+        "displayName": "Deep Haze",
+        "canonical": "oklch(73.4% 0.012 243)",
+        "tonalRamp": [
+          "#090B0D",
+          "#222629",
+          "#3D4347",
+          "#5C6267",
+          "#7D8389",
+          "#A0A6AB",
+          "#C5CACE",
+          "#ECEFF2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name on the horizon only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles; the contact title is the one enlarged headline."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Row titles in lists and tables, the hero lead, the About quote, phone menu links."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading text at normal width."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Subsection headings, table categories, buttons."
+      },
+      "label-quiet": {
+        "displayName": "Label quiet",
+        "purpose": "Nav and channel links, greeting transliteration, work kinds, log heads and status."
+      },
+      "email": {
+        "displayName": "Email",
+        "purpose": "The email address; the only width-112 setting."
+      },
+      "greeting-arabic": {
+        "displayName": "Arabic greeting",
+        "purpose": "The salam in the top bar."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sun-glow",
+        "value": "0 10px 24px -12px rgba(224, 163, 58, .8)",
+        "purpose": "Amber button hover only."
+      },
+      {
+        "name": "dot-halo",
+        "value": "0 0 0 4px rgba(224, 163, 58, .18)",
+        "purpose": "Live status dot only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The single easing for all motion."
+      },
+      {
+        "name": "button",
+        "value": ".25s",
+        "purpose": "Button lift, fill and glow."
+      },
+      {
+        "name": "row-wash",
+        "value": ".3s",
+        "purpose": "Row hover washes and the phone menu fade."
+      },
+      {
+        "name": "channel-indent",
+        "value": ".35s",
+        "purpose": "Channel row indent."
+      },
+      {
+        "name": "arrow",
+        "value": ".4s",
+        "purpose": "Arrow slide."
+      },
+      {
+        "name": "underline",
+        "value": ".45s",
+        "purpose": "Link underline draw."
+      },
+      {
+        "name": "shot-zoom",
+        "value": ".7s",
+        "purpose": "Work screenshot 3% zoom."
+      },
+      {
+        "name": "settle",
+        "value": "1.8s",
+        "purpose": "The name halves drift 2.4vw inward and settle on the horizon; the one load moment, removed under reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide-max",
+        "value": "1100px"
+      },
+      {
+        "name": "phone",
+        "value": "900px"
+      },
+      {
+        "name": "portrait",
+        "value": "max-aspect-ratio: 1/1"
+      }
+    ],
+    "hero": {
+      "photoFocus": "47.4% 60% (portrait: 47.4% 50%)",
+      "horizon": "top: calc(60svh - 11.9vw), name translated up 86%",
+      "split": "first half right: 61.5%; last half left: 57.5%",
+      "portrait": "halves stacked, left-aligned, bottom: 57%",
+      "note": "Fitted to assets/images/portrait.jpg; re-measure if the photo changes."
+    },
+    "knownLimits": [
+      "Hero portrait.jpg is 1008x1008, upscaled about 1.43x full-bleed at 1440 wide; this is the only copy that exists, so the softness is accepted (see assets/images/provenance.json).",
+      "The Habit Project Tracker screenshot shows the app's sign-in screen, which is its real first screen (provenance.json).",
+      "Focus ring: amber on slate and deep, ink on sky, mist, the top bar and the hero strip (amber there would be under 3:1)."
+    ]
+  },
+  "components": [
+    {
+      "name": "Sun Button",
+      "kind": "button",
+      "refersTo": "button-sun",
+      "description": "The one amber primary action per page.",
+      "html": "<div class=\"ds-ground-sky\"><a class=\"ds-btn ds-btn-sun\" href=\"#\"><span>Watch on YouTube</span><svg class=\"ds-arrow\" viewBox=\"0 0 24 12\" aria-hidden=\"true\"><path d=\"M0 6h22M17 1l5 5-5 5\"/></svg></a></div>",
+      "css": ":host{--sky:#D9DDDF;--mist:#BCC1C5;--slate:#4C5257;--deep:#16191C;--foam:#EEF0F1;--ink:#16191C;--ink-2:#3E444A;--sun:#E0A33A;--ease:cubic-bezier(0.16,1,0.3,1);--f:\"Archivo\",system-ui,sans-serif} .ds-ground-sky{background:var(--sky);padding:32px} .ds-arrow{width:22px;height:12px;fill:none;stroke:currentColor;stroke-width:1.3;flex:none;transition:transform .4s var(--ease)} .ds-btn{display:inline-flex;align-items:center;gap:16px;padding:15px 22px 15px 24px;text-decoration:none;font-family:var(--f);font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;border:1px solid transparent;border-radius:0;transition:transform .25s var(--ease),background-color .25s,color .25s,border-color .25s,box-shadow .25s}.ds-btn:hover{transform:translateY(-2px)}.ds-btn:hover .ds-arrow{transform:translateX(4px)}.ds-btn:active{transform:translateY(0) scale(.98)} .ds-btn-sun{background:var(--sun);color:var(--deep)} .ds-btn-sun:hover{box-shadow:0 10px 24px -12px rgba(224,163,58,.8)} .ds-btn-sun:focus-visible{outline:2px solid var(--ink);outline-offset:3px}"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "button-line",
+      "description": "Hairline secondary action; fills ink on hover.",
+      "html": "<div class=\"ds-ground-sky\"><a class=\"ds-btn ds-btn-line\" href=\"#\"><span>See my projects</span><svg class=\"ds-arrow\" viewBox=\"0 0 24 12\" aria-hidden=\"true\"><path d=\"M0 6h22M17 1l5 5-5 5\"/></svg></a></div>",
+      "css": ":host{--sky:#D9DDDF;--mist:#BCC1C5;--slate:#4C5257;--deep:#16191C;--foam:#EEF0F1;--ink:#16191C;--ink-2:#3E444A;--sun:#E0A33A;--ease:cubic-bezier(0.16,1,0.3,1);--f:\"Archivo\",system-ui,sans-serif} .ds-ground-sky{background:var(--sky);padding:32px} .ds-arrow{width:22px;height:12px;fill:none;stroke:currentColor;stroke-width:1.3;flex:none;transition:transform .4s var(--ease)} .ds-btn{display:inline-flex;align-items:center;gap:16px;padding:15px 22px 15px 24px;text-decoration:none;font-family:var(--f);font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;border:1px solid transparent;border-radius:0;transition:transform .25s var(--ease),background-color .25s,color .25s,border-color .25s,box-shadow .25s}.ds-btn:hover{transform:translateY(-2px)}.ds-btn:hover .ds-arrow{transform:translateX(4px)}.ds-btn:active{transform:translateY(0) scale(.98)} .ds-btn-line{border-color:var(--ink);color:var(--ink)} .ds-btn-line:hover{background:var(--ink);color:var(--foam)} .ds-btn-line:focus-visible{outline:2px solid var(--ink);outline-offset:3px}"
+    },
+    {
+      "name": "Top Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Arabic salam left, section links right; the underline draws on hover.",
+      "html": "<header class=\"ds-top\"><a class=\"ds-greet\" href=\"#\"><span class=\"ds-greet-ar\" lang=\"ar\" dir=\"rtl\">السَّلَامُ عَلَيْكُمْ</span><span class=\"ds-greet-en\">Assalamu Alaikum</span></a><nav class=\"ds-nav\"><a href=\"#\">About</a><a href=\"#\">Tools</a><a href=\"#\">Projects</a><a href=\"#\">Now</a><a href=\"#\">Contact</a></nav></header>",
+      "css": ":host{--sky:#D9DDDF;--mist:#BCC1C5;--slate:#4C5257;--deep:#16191C;--foam:#EEF0F1;--ink:#16191C;--ink-2:#3E444A;--sun:#E0A33A;--ease:cubic-bezier(0.16,1,0.3,1);--f:\"Archivo\",system-ui,sans-serif} .ds-top{display:flex;align-items:center;justify-content:space-between;padding:26px 32px;background:var(--sky);color:var(--ink);font-family:var(--f)} .ds-greet{display:flex;align-items:baseline;gap:14px;text-decoration:none;color:inherit} .ds-greet-ar{font-family:\"Noto Naskh Arabic\",\"Traditional Arabic\",serif;font-size:22px;line-height:1} .ds-greet-en{font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2)} .ds-nav{display:flex;gap:34px} .ds-nav a{color:inherit;text-decoration:none;font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;padding:6px 0;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .45s var(--ease)} .ds-nav a:hover{background-size:100% 1px} .ds-nav a:focus-visible,.ds-greet:focus-visible{outline:2px solid var(--ink);outline-offset:3px}"
+    },
+    {
+      "name": "Work Row",
+      "kind": "custom",
+      "refersTo": "work-row",
+      "description": "A project as a hairline row on slate: screenshot, expanded name, description, kind, amber arrow.",
+      "html": "<div class=\"ds-ground-slate\"><a class=\"ds-work\" href=\"#\"><span class=\"ds-work-shot\"></span><span class=\"ds-work-name\">Blos Routine</span><span class=\"ds-work-desc\">A focused routine planner for consistent daily execution.</span><span class=\"ds-work-kind\">Productivity</span><svg class=\"ds-arrow\" viewBox=\"0 0 24 12\" aria-hidden=\"true\"><path d=\"M0 6h22M17 1l5 5-5 5\"/></svg></a></div>",
+      "css": ":host{--sky:#D9DDDF;--mist:#BCC1C5;--slate:#4C5257;--deep:#16191C;--foam:#EEF0F1;--ink:#16191C;--ink-2:#3E444A;--sun:#E0A33A;--ease:cubic-bezier(0.16,1,0.3,1);--f:\"Archivo\",system-ui,sans-serif} .ds-ground-slate{background:var(--slate);color:var(--foam);padding:24px 32px;font-family:var(--f)} .ds-arrow{width:22px;height:12px;fill:none;stroke:currentColor;stroke-width:1.3;flex:none;transition:transform .4s var(--ease)} .ds-work{display:grid;grid-template-columns:120px minmax(0,1fr) minmax(0,1.3fr) 110px 24px;gap:24px;align-items:center;padding:13px 0;border-top:1px solid rgba(238,240,241,.4);border-bottom:1px solid rgba(238,240,241,.2);color:inherit;text-decoration:none;transition:background-color .3s} .ds-work-shot{display:block;aspect-ratio:8/5;background:var(--deep)} .ds-work-name{font-weight:300;font-stretch:125%;font-variation-settings:\"wdth\" 125;font-size:1.6rem;line-height:1.1} .ds-work-desc{color:#CDD2D6;font-size:16px} .ds-work-kind{font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#CDD2D6} .ds-work .ds-arrow{color:var(--sun)} .ds-work:hover{background:rgba(238,240,241,.06)} .ds-work:hover .ds-arrow{transform:translateX(4px)} .ds-work:focus-visible{outline:2px solid var(--sun);outline-offset:3px}"
+    },
+    {
+      "name": "Log Row with Live Dot",
+      "kind": "custom",
+      "refersTo": "log-row",
+      "description": "A challenge in the Now log on deep water, led by the amber live dot.",
+      "html": "<div class=\"ds-ground-deep\"><table class=\"ds-log\"><tbody><tr><th scope=\"row\">Misogi 2026</th><td>Earn $1,000 freelancing</td><td>60 days</td><td class=\"ds-log-status\"><span class=\"ds-dot\" aria-hidden=\"true\"></span>In progress</td></tr></tbody></table></div>",
+      "css": ":host{--sky:#D9DDDF;--mist:#BCC1C5;--slate:#4C5257;--deep:#16191C;--foam:#EEF0F1;--ink:#16191C;--ink-2:#3E444A;--sun:#E0A33A;--ease:cubic-bezier(0.16,1,0.3,1);--f:\"Archivo\",system-ui,sans-serif} .ds-ground-deep{background:var(--deep);color:var(--foam);padding:24px 32px;font-family:var(--f)} .ds-log{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums} .ds-log th,.ds-log td{text-align:left;padding:22px 16px 22px 0;border-bottom:1px solid rgba(238,240,241,.16)} .ds-log th{font-weight:300;font-stretch:125%;font-variation-settings:\"wdth\" 125;font-size:1.5rem;line-height:1.15} .ds-log td{color:#A3AAB0} .ds-log td.ds-log-status{color:var(--foam);white-space:nowrap;font-size:13px;font-weight:500;letter-spacing:.12em;text-transform:uppercase} .ds-log tr{transition:background-color .3s} .ds-log tr:hover{background:rgba(238,240,241,.05)} .ds-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--sun);margin-right:12px;box-shadow:0 0 0 4px rgba(224,163,58,.18);vertical-align:1px}"
+    },
+    {
+      "name": "Channel Row",
+      "kind": "custom",
+      "refersTo": "channel-row",
+      "description": "A social channel as a hairline row that indents on hover.",
+      "html": "<div class=\"ds-ground-deep\"><ul class=\"ds-channels\"><li><a href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\"><rect x=\"1\" y=\"4\" width=\"22\" height=\"16\" rx=\"4\" fill=\"#FF0000\"/><path d=\"M10 8.5v7l6-3.5z\" fill=\"#fff\"/></svg><span class=\"ds-ch-name\">YouTube</span><span class=\"ds-ch-handle\">@zahinarman24662</span></a></li></ul></div>",
+      "css": ":host{--sky:#D9DDDF;--mist:#BCC1C5;--slate:#4C5257;--deep:#16191C;--foam:#EEF0F1;--ink:#16191C;--ink-2:#3E444A;--sun:#E0A33A;--ease:cubic-bezier(0.16,1,0.3,1);--f:\"Archivo\",system-ui,sans-serif} .ds-ground-deep{background:var(--deep);color:var(--foam);padding:24px 32px;font-family:var(--f)} .ds-channels{list-style:none;margin:0;padding:0;border-top:1px solid rgba(238,240,241,.3)} .ds-channels a{display:grid;grid-template-columns:28px 1fr auto;gap:18px;align-items:center;padding:20px 4px;border-bottom:1px solid rgba(238,240,241,.16);color:inherit;text-decoration:none;transition:padding .35s var(--ease),background-color .3s} .ds-channels a:hover{padding-left:14px;background:rgba(238,240,241,.06)} .ds-channels a:focus-visible{outline:2px solid var(--sun);outline-offset:3px} .ds-ch-name{font-size:20px} .ds-ch-handle{font-size:14px;color:#A3AAB0}"
+    },
+    {
+      "name": "Email Link",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "The amber email address on deep water, width 112, with a permanent hairline underline.",
+      "html": "<div class=\"ds-ground-deep\"><a class=\"ds-mail\" href=\"#\"><span>name@example.com</span><svg class=\"ds-arrow\" viewBox=\"0 0 24 12\" aria-hidden=\"true\"><path d=\"M0 6h22M17 1l5 5-5 5\"/></svg></a></div>",
+      "css": ":host{--sky:#D9DDDF;--mist:#BCC1C5;--slate:#4C5257;--deep:#16191C;--foam:#EEF0F1;--ink:#16191C;--ink-2:#3E444A;--sun:#E0A33A;--ease:cubic-bezier(0.16,1,0.3,1);--f:\"Archivo\",system-ui,sans-serif} .ds-ground-deep{background:var(--deep);color:var(--foam);padding:24px 32px;font-family:var(--f)} .ds-arrow{width:22px;height:12px;fill:none;stroke:currentColor;stroke-width:1.3;flex:none;transition:transform .4s var(--ease)} .ds-mail{display:inline-flex;align-items:center;gap:18px;text-decoration:none;font-weight:300;font-stretch:112%;font-variation-settings:\"wdth\" 112;font-size:1.7rem;color:var(--sun);padding-bottom:6px;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat} .ds-mail .ds-arrow{width:30px;height:16px} .ds-mail:hover .ds-arrow{transform:translateX(6px)} .ds-mail:focus-visible{outline:2px solid var(--sun);outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Wading Out at Cox's Bazar",
+    "overview": "The page is the overcast Bay of Bengal Zahin stands in. It opens on his own seaside photo, full-bleed, with his name set on the photo's horizon line and split around his figure, so he stands between \"Zahin\" and \"Arman\". Every section below is one step deeper into the water: sky, mist, slate swell, then deep water twice. Scrolling is wading. The page ends dark because he is a dark-mode advocate.\n\nThe world is grey, flat and calm. Depth comes from the ground colour changing, never from cards, shadows or layering. Structure is carried by 1px hairlines: tide-table rows, a list of works, a log of challenges, a list of channels. Corners are square. One warm amber, the low sun behind cloud, is the only colour that is not grey, and it is rationed to the primary action, live markers, the forward arrow on works, the email address and focus on dark water.\n\nType is one family, Archivo, used across its width axis: expanded and light for the name, headings and row titles (letters as wide as a horizon), normal width for reading text, and small tracked capitals for labels. Noto Naskh Arabic carries the salam greeting. Motion is slow and settling: one authored load moment, then quiet hover responses on a long ease-out.",
+    "keyCharacteristics": [
+      "Depth by ground: sky, mist, slate, deep, each section one step down.",
+      "The name on the horizon, split around his figure, as the one signature.",
+      "One amber accent, rationed; everything else is grey.",
+      "Archivo across its width axis: expanded light display, normal-width body.",
+      "Square corners and 1px hairlines; no cards, no elevation.",
+      "One load animation; all other motion is a response to the pointer."
+    ],
+    "rules": [
+      {
+        "name": "The Sun Behind Cloud Rule",
+        "body": "Amber is the only non-grey colour and stays under a few percent of any viewport. It may fill, underline, mark or point; it never sets text on sky or mist.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Step Deeper Rule",
+        "body": "Section grounds descend in order: sky, mist, slate, deep. A new section takes the next step or repeats deep; it never climbs back up. Two consecutive deep sections are separated by a foam hairline at 14% opacity.",
+        "section": "colors"
+      },
+      {
+        "name": "The Horizon Width Rule",
+        "body": "Width tracks scale: anything set at title size or larger is expanded (wdth 125) and light (250 to 300); reading text stays at normal width and 400. Do not set body copy expanded or headings at normal width.",
+        "section": "typography"
+      },
+      {
+        "name": "The Salam Rule",
+        "body": "The Arabic greeting is always set in Noto Naskh Arabic with `lang=\"ar\" dir=\"rtl\"`, never in Archivo, never faux-styled.",
+        "section": "typography"
+      },
+      {
+        "name": "The Still Water Rule",
+        "body": "Nothing floats. Depth comes from the ground colour descending, from hairlines and from translucent foam washes on hover (5 to 6%), never from a resting shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do give each new section the next ground down (sky, mist, slate, deep) or another deep, and separate consecutive deep sections with a foam hairline at 14%.",
+      "Do set anything title-sized or larger in Archivo expanded (wdth 125) at weight 250 to 300, and body at normal width, 400.",
+      "Do align full-bleed bars to the content using the shared edge gutter, so bar content and wrap content share one left edge.",
+      "Do present collections as hairline rows (1px rules, foam or ink at 14 to 20%) with a hover wash, not as cards.",
+      "Do keep amber to fills, 1px underlines, arrows, live dots, and focus on dark grounds.",
+      "Do re-measure the horizon values if the hero photograph changes."
+    ],
+    "donts": [
+      "Don't set amber text on sky or mist grounds.",
+      "Don't add a second accent colour or a second amber button on the same page.",
+      "Don't round corners; the only circle is the 8px status dot.",
+      "Don't add resting shadows or raised cards; the only shadows are the two amber light effects.",
+      "Don't add a second load animation; the name settling on the horizon is the only one.",
+      "Don't set the Arabic greeting in Archivo or without `lang=\"ar\" dir=\"rtl\"`."
+    ]
+  }
+}
